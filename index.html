@@ -2106,7 +2106,7 @@ function welcome() {
   load();
   await photosInit();
   const h = location.hash.slice(1); if (h && VIEWS[h]) route = h;
-  if (DEMO) $('#demoBar').innerHTML = `<div class="demo-bar">Demo version — changes reset when you close this tab. <a href="${SHOP_URL}" target="_blank" rel="noopener">Get the full planner on Etsy →</a></div>`;
+  if (DEMO) $('#demoBar').innerHTML = `<div class="demo-bar">Demo version — changes reset when you close this tab. <a href="${SHOP_URL}/listing/4641140580" target="_blank" rel="noopener">Get the full planner on Etsy →</a></div>`;
   if (S.timer) runTick();
   render();
   if (!S.settings.onboarded && !DEMO) welcome();
